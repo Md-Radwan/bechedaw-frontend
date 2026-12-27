@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Bechedaw member avatar">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#27a271"/>
+      <stop offset="1" stop-color="#14543d"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="100" fill="url(#a)"/>
+  <circle cx="100" cy="78" r="36" fill="#d8f5e4"/>
+  <path d="M36 176c8-38 34-56 64-56s56 18 64 56" fill="#d8f5e4"/>
+</svg>

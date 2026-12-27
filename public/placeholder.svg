@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="No image available">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#effbf4"/>
+      <stop offset="1" stop-color="#d8f5e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <g fill="none" stroke="#4cbe8c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <rect x="270" y="190" width="260" height="200" rx="28"/>
+    <circle cx="345" cy="260" r="22" fill="#82d8af" stroke="none"/>
+    <path d="M290 360l70-70 52 50 40-38 58 58"/>
+  </g>
+  <text x="400" y="460" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#15694b" letter-spacing="0.5">Bechedaw.com</text>
+  <text x="400" y="492" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" fill="#4cbe8c">Image coming soon</text>
+</svg>
