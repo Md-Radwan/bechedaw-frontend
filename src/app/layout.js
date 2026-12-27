@@ -5,6 +5,7 @@ import { AuthProvider } from "@/context/AuthContext";
 import Navbar from "@/components/layout/Navbar";
 import FooterGate from "@/components/layout/FooterGate";
 import AssistantWidget from "@/components/assistant/AssistantWidget";
+import Chatbot from "@/components/chatbot";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -43,7 +44,8 @@ export default function RootLayout({ children }) {
           <Navbar />
           <main className="flex-1">{children}</main>
           <FooterGate />
-          <AssistantWidget />
+          {/* <AssistantWidget /> */}
+          <Chatbot />
           <Toaster
             position="top-center"
             toastOptions={{
