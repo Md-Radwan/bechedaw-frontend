@@ -64,7 +64,7 @@ export async function POST(request) {
       .join("\n\n");
 
     const result = await ai.interactions.create({
-      model: process.env.GEMINI_MODEL || "gemini-3.8-flash",
+      model: process.env.GEMINI_MODEL || "gemini-3.5-flash-lite",
       system_instruction: `
         You are the official helpful assistant of this website.
         Answer based on the website context below.
